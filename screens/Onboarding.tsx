@@ -9,13 +9,13 @@ interface OnboardingProps {
 const Onboarding: React.FC<OnboardingProps> = ({ onStart }) => {
   return (
     <div className="min-h-screen bg-white flex flex-col items-center justify-between px-8 py-12 text-center">
-      <div className="w-full relative h-[60vh] rounded-[40px] overflow-hidden">
+      <div className="w-full relative h-[60vh] rounded-[40px] overflow-hidden shadow-2xl shadow-teal-50">
         <img 
-          src="https://picsum.photos/seed/health-doc/800/1200" 
-          alt="Trusted Doctor" 
-          className="w-full h-full object-cover"
+          src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=800&h=1200" 
+          alt="Trusted Healthcare Professionals" 
+          className="w-full h-full object-cover transform scale-105 hover:scale-100 transition-transform duration-1000"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-white via-transparent to-transparent"></div>
+        <div className="absolute inset-0 bg-gradient-to-t from-white via-white/10 to-transparent"></div>
       </div>
       
       <div className="space-y-4">
@@ -29,7 +29,7 @@ const Onboarding: React.FC<OnboardingProps> = ({ onStart }) => {
 
       <button 
         onClick={onStart}
-        className="w-full bg-[#4FD1C5] text-white py-5 rounded-[24px] font-bold text-xl flex items-center justify-center space-x-2 shadow-xl shadow-teal-100 active:scale-[0.98] transition-all"
+        className="w-full bg-[#4FD1C5] text-white py-5 rounded-[24px] font-bold text-xl flex items-center justify-center space-x-2 shadow-xl shadow-teal-100 active:scale-[0.98] transition-all hover:bg-[#38b2ac]"
       >
         <span>Get Started</span>
         <ChevronRight size={24} />
